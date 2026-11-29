@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,9 +6,9 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Pratik Mahobiya - Portfolio</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Pratik Mahobiya | Senior Python Engineer & Technical Lead</title>
+  <meta name="description" content="Pratik Mahobiya - Senior Python Engineer and Technical Lead with 6.5+ years of experience in Python, Django, Flask, backend architecture, microservices, AWS and Azure.">
+  <meta name="keywords" content="Pratik Mahobiya, Python Developer, Technical Lead, Software Architect, Django, Flask, Backend Engineer, Microservices, AWS, Azure">
 
   <link href="{% static 'img/favicon.png' %}" rel="icon">
   <link href="{% static 'img/apple-touch-icon.png' %}" rel="apple-touch-icon">
@@ -27,19 +28,24 @@
 
 <body>
 
-  <button type="button" class="mobile-nav-toggle d-xl-none"><i class="icofont-navigation-menu"></i></button>
+  <button type="button" class="mobile-nav-toggle d-xl-none">
+    <i class="icofont-navigation-menu"></i>
+  </button>
 
   <header id="header">
     <div class="d-flex flex-column">
 
       <div class="profile">
-        <img src="{% static 'img/profile-5.jpg' %}" alt="" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="{% url 'index' %}">Pratik Mahobiya</a></h1>
+        <img src="{% static 'img/profile-5.jpg' %}" alt="Pratik Mahobiya" class="img-fluid rounded-circle">
+        <h1 class="text-light">
+          <a href="{% url 'index' %}">Pratik Mahobiya</a>
+        </h1>
+
         <div class="social-links mt-3 text-center">
-          <a href="https://github.com/PratikMahobiya?tab=repositories" class="github" target="_blank"><i class="bx bxl-github"></i></a>
-          <a href="https://www.facebook.com/pratik.mahobiya" class="facebook" target="_blank"><i class="bx bxl-facebook"></i></a>
-          <a href="https://www.instagram.com/pratik_mahobiya/" class="instagram" target="_blank"><i class="bx bxl-instagram"></i></a>
-          <a href="https://www.linkedin.com/in/pratik-mahobiya-57098b199/" class="linkedin" target="_blank"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://github.com/PratikMahobiya?tab=repositories" class="github" target="_blank" rel="noopener noreferrer"><i class="bx bxl-github"></i></a>
+          <a href="https://www.facebook.com/pratik.mahobiya" class="facebook" target="_blank" rel="noopener noreferrer"><i class="bx bxl-facebook"></i></a>
+          <a href="https://www.instagram.com/pratik_mahobiya/" class="instagram" target="_blank" rel="noopener noreferrer"><i class="bx bxl-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/pratik-mahobiya-57098b199/" class="linkedin" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin"></i></a>
         </div>
       </div>
 
@@ -47,11 +53,13 @@
         <ul>
           <li class="active"><a href="/"><i class="bx bx-home"></i> <span>Home</span></a></li>
           <li><a href="#about"><i class="bx bx-user"></i> <span>About</span></a></li>
+          <li><a href="#skills"><i class="bx bx-code-alt"></i> <span>Skills</span></a></li>
           <li><a href="#resume"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-          <li><a href="#services"><i class="bx bx-server"></i> Services</a></li>
+          <li><a href="#projects"><i class="bx bx-server"></i> Projects</a></li>
+          <li><a href="#services"><i class="bx bx-layer"></i> Expertise</a></li>
           <li><a href="#contact"><i class="bx bx-envelope"></i> Contact</a></li>
         </ul>
-      </nav><button type="button" class="mobile-nav-toggle d-xl-none"><i class="icofont-navigation-menu"></i></button>
+      </nav>
 
     </div>
   </header>
@@ -59,59 +67,73 @@
   <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
     <div class="hero-container" data-aos="fade-in">
       <h1>Pratik Mahobiya</h1>
-      <p>I am a <span class="typed" data-typed-items="Senior Backend Engineer, Microservices Architect, Python/Django Expert, Algo Trader."></span></p>
+      <p>
+        I am a
+        <span class="typed" data-typed-items="Senior Python Engineer, Technical Lead, Backend Engineer, Software Architect, Django Developer"></span>
+      </p>
     </div>
   </section>
 
   <main id="main">
 
+    <!-- About Section -->
     <section id="about" class="about">
       <div class="container">
 
         <div class="section-title">
           <h2>About</h2>
-          <p>Highly skilled and metrics-driven Senior Backend Engineer with 6+ years of experience architecting, scaling, and deploying high-throughput microservices and distributed monolithic systems using Python, Django, and Flask. Recognized expert in event-driven cloud ecosystems (AWS SQS), low-latency distributed caching architectures (Redis), and secure algorithmic trading infrastructure. Proven capability to lead cross-functional SDLC phases independently and communicate asynchronously within global, remote-first development environments.</p>
+          <p>
+            Results-driven Python Backend Engineer and Technical Leader with 6.5+ years of experience designing, architecting, and delivering scalable backend applications, microservices, distributed systems, and cloud-based solutions using Python, Django, and Flask. Experienced in independently owning backend architecture, driving technical decisions, and leading teams of 3–5 developers for 2+ years. Strong expertise in system design, REST API architecture, database optimization, distributed caching, asynchronous processing, and cloud integrations across AWS and Azure. Proven track record of modernizing monolithic applications, improving system performance, and delivering reliable production solutions.
+          </p>
         </div>
 
         <div class="row">
           <div class="col-lg-4" data-aos="fade-right">
             <img src="{% static 'img/profile-5.jpg' %}" class="img-fluid" alt="Pratik Mahobiya">
           </div>
+
           <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>Senior Backend Engineer | India (Available for Global Remote Roles)</h3>
+            <h3>Senior Python Engineer | Technical Lead</h3>
+
+            <p>
+              I specialize in backend engineering, system architecture, scalable API development, and technical leadership.
+            </p>
+
             <div class="row">
               <div class="col-lg-6">
                 <ul>
                   <li><i class="icofont-rounded-right"></i> <strong>Name:</strong> Pratik Mahobiya</li>
-                  <li><i class="icofont-rounded-right"></i> <strong>Degree:</strong> B.E. in Computer Science (65%)</li>
-                  <li><i class="icofont-rounded-right"></i> <strong>City:</strong> India (Available for Global Remote)</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>Degree:</strong> B.E. Computer Science</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>Location:</strong> Pune, India</li>
                   <li><i class="icofont-rounded-right"></i> <strong>Phone:</strong> +91-7000681073</li>
                   <li><i class="icofont-rounded-right"></i> <strong>Email:</strong> pratikmahobiya20@gmail.com</li>
-                  <li><i class="icofont-rounded-right"></i> <strong>Freelance:</strong> Available</li>
                 </ul>
               </div>
+
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="icofont-rounded-right"></i> <strong>Profile:</strong> Software Backend Expert</li>
-                  <li><i class="icofont-rounded-right"></i> <strong>Experience:</strong> 6+ Years</li>
-                  <li><i class="icofont-rounded-right"></i> <strong>GitHub:</strong> <a href="https://github.com/PratikMahobiya?tab=repositories" target="_blank">View Profile</a></li>
-                  <li><i class="icofont-rounded-right"></i> <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/pratik-mahobiya-57098b199/" target="_blank">View Profile</a></li>
-                  <li><i class="icofont-rounded-right"></i> <strong>Core Stack:</strong> Python, Django, Flask, AWS</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>Experience:</strong> 6.5+ Years</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>Current Role:</strong> IT Analyst</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>Core Stack:</strong> Python, Django, Flask</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>GitHub:</strong> <a href="https://github.com/PratikMahobiya?tab=repositories" target="_blank" rel="noopener noreferrer">View Profile</a></li>
+                  <li><i class="icofont-rounded-right"></i> <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/pratik-mahobiya-57098b199/" target="_blank" rel="noopener noreferrer">View Profile</a></li>
                 </ul>
               </div>
             </div>
+
           </div>
         </div>
 
       </div>
     </section>
 
+    <!-- Skills Section -->
     <section id="skills" class="skills section-bg">
       <div class="container">
 
         <div class="section-title">
           <h2>Technical Skills</h2>
-          <p>Core technological competencies curated for stable enterprise scale and automated system deployments.</p>
+          <p>Technical expertise across backend development, architecture, cloud platforms, distributed systems, and integrations.</p>
         </div>
 
         <div class="row skills-content">
@@ -119,172 +141,218 @@
           <div class="col-lg-6" data-aos="fade-up">
 
             <div class="progress">
-              <span class="skill">Python (Expert), SQL, Bash Shell Scripting <i class="val">95%</i></span>
+              <span class="skill">Python, Django, Flask, Django REST Framework <i class="val">95%</i></span>
               <div class="progress-bar-wrap">
                 <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div>
 
             <div class="progress">
-              <span class="skill">Django, Django REST Framework (DRF), FastAPI, Flask, Celery <i class="val">90%</i></span>
+              <span class="skill">REST APIs, Microservices, System Design <i class="val">90%</i></span>
               <div class="progress-bar-wrap">
                 <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div>
 
             <div class="progress">
-              <span class="skill">PostgreSQL, MySQL, Redis (Distributed Caching), MongoDB <i class="val">85%</i></span>
+              <span class="skill">PostgreSQL, MongoDB, Azure SQL Database <i class="val">85%</i></span>
               <div class="progress-bar-wrap">
                 <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div>
-            
+
+            <div class="progress">
+              <span class="skill">Redis, Celery, Cron Jobs <i class="val">85%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
           </div>
 
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
 
             <div class="progress">
-              <span class="skill">AWS (SQS, S3, EC2), Docker, Nginx, Render, Linux, CI/CD <i class="val">85%</i></span>
+              <span class="skill">AWS (S3, SQS), Microsoft Azure (Functions, ADLS) <i class="val">85%</i></span>
               <div class="progress-bar-wrap">
                 <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div>
 
             <div class="progress">
-              <span class="skill">RESTful APIs, WebSockets, gRPC, Webhooks, Multi-Broker APIs <i class="val">90%</i></span>
+              <span class="skill">WebSockets, Webhooks, Third-party APIs <i class="val">90%</i></span>
               <div class="progress-bar-wrap">
                 <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div>
 
             <div class="progress">
-              <span class="skill">OpenCV, TensorFlow, Pandas, NumPy, MetaTrader5 <i class="val">80%</i></span>
+              <span class="skill">Multithreading, Multiprocessing, ThreadPoolExecutor <i class="val">85%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <div class="progress">
+              <span class="skill">Technical Leadership, Code Reviews, Mentoring <i class="val">90%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div>
 
           </div>
 
         </div>
-
       </div>
     </section>
 
+    <!-- Resume Section -->
     <section id="resume" class="resume">
       <div class="container">
 
         <div class="section-title">
           <h2>Resume</h2>
+          <p>Professional experience, technical contributions, and education.</p>
         </div>
 
         <div class="row">
+
           <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Summary</h3>
+
+            <h3 class="resume-title">Professional Summary</h3>
+
             <div class="resume-item pb-0">
               <h4>Pratik Mahobiya</h4>
-              <p><em>Backend specialist with 6+ years of experience architecting scalable microservices and monolithic solutions using Python, Django, Flask, and AWS. Recognized expert in event-driven cloud ecosystems (AWS SQS), low-latency distributed caching architectures (Redis), and secure algorithmic trading infrastructure.</em></p>
+              <p>
+                <em>
+                  Python Backend Engineer and Technical Leader with 6.5+ years of experience in backend architecture, microservices, distributed systems, cloud integrations, and engineering team leadership.
+                </em>
+              </p>
               <ul>
-                <li>Senior Backend Engineer | India (Available for Global Remote Roles)</li>
+                <li>Technical leadership experience with teams of 3–5 developers</li>
+                <li>Backend architecture and system design</li>
+                <li>Python, Django, Flask, AWS and Azure</li>
                 <li>+91-7000681073</li>
                 <li>pratikmahobiya20@gmail.com</li>
               </ul>
             </div>
 
+            <h3 class="resume-title">Technical Leadership</h3>
+
+            <div class="resume-item">
+              <h4>Engineering Leadership & Architecture</h4>
+              <ul>
+                <li>Led a team of 3–5 developers for over 2 years.</li>
+                <li>Drove technical decisions, task allocation, and code reviews.</li>
+                <li>Mentored developers and participated in technical interviews.</li>
+                <li>Collaborated with clients and stakeholders to translate business requirements into technical solutions.</li>
+                <li>Contributed to technical planning and software development lifecycle activities.</li>
+              </ul>
+            </div>
+
             <h3 class="resume-title">Education</h3>
+
             <div class="resume-item">
               <h4>Bachelor of Engineering (B.E.) in Computer Science</h4>
-              <h5>2015 - 2019</h5>
-              <p><em>Rungta College of Engineering and Technology (CSVTU), Raipur</em></p>
-              <p>Completed engineering with First Division (65%).</p>
+              <h5>May 2019</h5>
+              <p><em>Rungta College of Engineering and Technology, Raipur</em></p>
+              <p>Percentage: 64.47%</p>
             </div>
-            
-            <h3 class="resume-title">Early Career & Training</h3>
+
+            <h3 class="resume-title">Early Career</h3>
+
             <div class="resume-item">
               <h4>Python Developer</h4>
               <h5>June 2020 - February 2021</h5>
-              <p><em>Aon Digicon LLP, Korba </em></p>
+              <p><em>Aon Digicon LLP, Korba</em></p>
               <ul>
-                <li>Developed advanced computer vision models, custom optical character recognition (OCR) systems, and multi-threaded image preprocessing data pipelines.</li>
-                <li>Utilized <strong>OpenCV, TensorFlow, Pandas, and Pytesseract</strong> to completely automate proprietary unstructured text extraction, lowering manual record processing times.</li>
+                <li>Developed computer vision and OCR solutions involving object detection, face recognition, and image processing pipelines.</li>
+                <li>Built Python-based automation and data processing solutions using OpenCV, TensorFlow, Pandas, NumPy, and Pytesseract.</li>
+                <li>Integrated Twilio for automated communication workflows.</li>
               </ul>
             </div>
+
           </div>
-          
+
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+
             <h3 class="resume-title">Professional Experience</h3>
+
             <div class="resume-item">
-              <h4>Tata Consultancy Services (TCS) | IT Analyst / Senior Backend Engineer</h4>
+              <h4>IT Analyst | Tata Consultancy Services</h4>
               <h5>May 2026 - Present</h5>
-              <p><em>Pune, India</em></p>
+              <p><em>Pune, India | Client: UBS</em></p>
               <ul>
-                <li><strong>Architect and optimize</strong> high-overhead enterprise <strong>Python</strong> backend architectures, prioritizing <strong>microservices decoupling</strong>, horizontal scaling, and zero-downtime application stability.</li>
-                <li>Collaborate across complex global distributed engineering networks using <strong>asynchronous workflows</strong> to ship clean, highly maintainable, and thoroughly unit-tested core modules.</li>
-                <li>Design high-performance <strong>RESTful</strong> system components and implement <strong>database query optimizations</strong> to reduce compute cycles across transaction-heavy environments.</li>
+                <li>Working on a Data Migration project for UBS, developing Python-based solutions to migrate and transform data between source systems and Azure SQL Database.</li>
+                <li>Developing Python-based Azure Functions for content processing and transformation as part of automated migration workflows.</li>
+                <li>Building workflows to extract file content from databases and store processed files in Azure Data Lake Storage (ADLS).</li>
               </ul>
             </div>
 
             <div class="resume-item">
-              <h4>Appiness Interactive | Software Developer</h4>
+              <h4>Software Developer | Appiness Interactive Pvt Ltd</h4>
               <h5>February 2022 - March 2026</h5>
-              <p><em>Bengaluru, India</em></p>
+              <p><em>Bengaluru, India | Clients: Manipal Hospital and Beroe Inc.</em></p>
               <ul>
-                <li>Architected the decomposition of an enterprise legacy monolithic system into fault-tolerant <strong>Flask microservices</strong>, establishing clean domain boundaries and accelerating localized deployment speeds.</li>
-                <li>Optimized high-traffic relational database endpoints by implementing <strong>Redis for distributed caching</strong>, slashing API response latencies by <strong>65%</strong> and increasing concurrent system throughput by <strong>40%</strong>.</li>
-                <li>Engineered an asynchronous, event-driven task processing machine utilizing <strong>AWS SQS</strong> to isolate background notification matrices, completely removing bottleneck vectors from the main application execution threads.</li>
-                <li>Authored, maintained, and deployed custom automated integration scripts to synchronize massive data sets across distributed external <strong>third-party APIs</strong>, eliminating manual operational bottlenecks.</li>
-                <li>Owned lifecycle components across the end-to-end SDLC, establishing unified technical architecture documentation to maximize async onboarding velocity.</li>
+                <li>Designed, developed, and maintained scalable backend applications and services using Python, Django, and Flask.</li>
+                <li>Independently designed and implemented backend components and microservices architecture, decoupling monolithic modules to improve maintainability, deployment flexibility, and fault isolation.</li>
+                <li>Led a team of 3–5 developers for 2+ years, driving technical decisions, task allocation, code reviews, and developer mentoring. Participated in technical interviews and collaborated with clients and stakeholders to translate business requirements into technical solutions.</li>
+                <li>Designed and implemented Redis-based distributed caching for high-traffic APIs, reducing response times by 65% and improving application throughput by 40%.</li>
+                <li>Integrated AWS services (S3, SQS), SendGrid, and third-party APIs to build storage, asynchronous processing, and communication workflows.</li>
+                <li>Developed automation solutions to synchronize data across external APIs and internal services, reducing manual operational overhead.</li>
+                <li>Collaborated across the SDLC from requirements gathering to production release, ensuring timely and high-quality deliveries.</li>
               </ul>
             </div>
-            
+
             <div class="resume-item">
-              <h4>Independent Contractor / Freelancer | Senior Python Backend Developer</h4>
+              <h4>Freelancer | Python Django Developer</h4>
               <h5>February 2021 - February 2022</h5>
               <p><em>Raipur, India</em></p>
               <ul>
-                <li>Designed and engineered responsive, database-driven web platforms using <strong>Django and Django REST Framework</strong>, integrating optimized search indexing, complex state mutations, and robust token-based client authentication layers.</li>
-                <li>Designed and coded <strong>AutoXP</strong>, a custom, production-grade <strong>algorithmic trading container infrastructure</strong> that processes real-time <strong>WebSocket</strong> tick feeds and handles low-latency multi-broker execution layers securely.</li>
-                <li>Configured, secured, and deployed modular web apps into live <strong>DigitalOcean Droplets managed by Nginx inverse proxies</strong>, achieving strict SSL/TLS encryption standard alignment.</li>
+                <li>Designed and developed responsive web applications and RESTful APIs using Django and Django REST Framework (DRF), implementing authentication, data processing, search, listing, create/update functionality, and third-party integrations.</li>
+                <li>Developed an algorithmic trading application, from strategy design to automated intraday execution using Python and broker APIs.</li>
+                <li>Deployed applications on DigitalOcean with NGINX, ensuring stable and secure production environments.</li>
               </ul>
             </div>
+
           </div>
         </div>
-
       </div>
     </section>
 
+    <!-- Projects Section -->
     <section id="projects" class="resume section-bg">
       <div class="container">
+
         <div class="section-title">
-          <h2>Representative Technical Projects</h2>
+          <h2>Technical Projects</h2>
+          <p>Selected backend engineering, system integration, and automation projects.</p>
         </div>
+
         <div class="row">
           <div class="col-lg-12" data-aos="fade-up">
-            
+
             <div class="resume-item">
-              <h4>Argrow: Automated Crypto Asset Execution System | Django, CoinDCX API, WebSockets, Render, Cron-jobs</h4>
+              <h4>AutoXP: Automated Multi-Broker Algorithmic Trading Platform</h4>
+              <h5>Python, Django, WebSockets, REST APIs, ThreadPoolExecutor</h5>
               <ul>
-                <li>Architected and delivered a commercialized, low-latency algorithmic trading infrastructure using <strong>Django</strong> to automate real-time cryptocurrency trade execution.</li>
-                <li>Implemented full-duplex communication pipelines utilizing <strong>WebSockets</strong> to stream real-time price feeds, processing sub-second execution thresholds with strict connection-drop recovery logic.</li>
-                <li>Integrated secure external <strong>CoinDCX API</strong> endpoints, handling cryptographic request signing, rate-limiting handlers, and multi-asset position token-allocation matrices.</li>
-                <li>Containerized and deployed the execution environment to <strong>Render web servers</strong>, configuring persistent background worker nodes and secure cloud environment variable management matrices.</li>
-                <li>Engineered scheduled background worker utilities using robust <strong>Cron-jobs</strong> to continuously reconcile account margins, manage trailing risk rules, and audit transactional execution records.</li>
+                <li>Independently architected and developed a multi-broker algorithmic trading platform supporting stocks, derivatives, cryptocurrency, and forex.</li>
+                <li>Designed broker integration architecture supporting Angel One SmartAPI, Zerodha KiteConnect, Fyers, CoinDCX, and MetaTrader5.</li>
+                <li>Implemented concurrent processing using multithreading and ThreadPoolExecutor for market data handling, strategy execution, and order processing.</li>
+                <li>Designed WebSocket-based real-time market data ingestion and automated trade execution workflows.</li>
+                <li>Developed automated trade monitoring, account reconciliation, and scheduled background processing.</li>
+                <li>Integrated WhatsApp API, Fast2SMS, and email notifications for automated trade alerts and reporting.</li>
+                <li>Managed application deployment and production execution workflows on Render.</li>
               </ul>
             </div>
 
             <div class="resume-item">
-              <h4>Alert Distribution System (ADS) — Flask, AWS SQS, Cron</h4>
+              <h4>ADS: Alert Distribution System</h4>
+              <h5>Python, Flask, AWS SQS, REST APIs, Cron Jobs</h5>
               <ul>
-                <li>Architected a high-volume notification microservice utilizing <strong>Flask and AWS SQS</strong> to handle delayed event messaging queues across multi-channel distribution nodes (Email, Teams, Slack, Zoom, WhatsApp).</li>
-                <li>Built the systemic pipeline framework to securely ingest third-party Datahub API profiles and dynamically map out dynamic processing states to maintain robust, fault-tolerant delivery metrics.</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>AutoXP: Automated Multi-Broker Execution Core</h4>
-              <ul>
-                <li>Designed a <strong>multi-threaded algorithmic asset execution engine</strong> processing quantitative parameters across Stocks, Options, Crypto, and Forex markets with automated rule-based trailing stop-losses.</li>
-                <li>Built and engineered direct API wrappers wrapping modern multi-broker endpoints, including <strong>MetaTrader5 (MQL5), Zerodha KiteConnect, Angel One SmartAPI, and Fyers API</strong>.</li>
+                <li>Developed a service to process and distribute alerts to users across Email, WhatsApp, Teams, Slack, and Zoom.</li>
+                <li>Implemented the service using Flask, AWS SQS, Cron Jobs, and third-party APIs to manage subscriptions, retrieve alerts, and track delivery status.</li>
+                <li>Designed an asynchronous workflow to fetch users and alerts based on subscription preferences, distribute notifications across multiple channels, and track delivery status.</li>
               </ul>
             </div>
 
@@ -293,143 +361,216 @@
       </div>
     </section>
 
+    <!-- Expertise Section -->
     <section id="services" class="services">
       <div class="container">
 
         <div class="section-title">
           <h2>Areas of Expertise</h2>
-          <p>Specialized domains where I bring deep technical knowledge and architectural strategy.</p>
+          <p>Core areas of backend engineering, technical architecture, and software development.</p>
         </div>
 
         <div class="row">
+
           <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up">
             <div class="icon"><i class="bx bx-layer"></i></div>
-            <h4 class="title"><a href="#">Microservices Architecture</a></h4>
-            <p class="description">Decomposing monolithic applications into scalable, fault-tolerant microservices using Docker and Flask.</p>
+            <h4 class="title"><a href="#resume">Backend Architecture</a></h4>
+            <p class="description">
+              Designing scalable backend applications, microservices, REST APIs, and decoupled application components.
+            </p>
           </div>
+
           <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon"><i class="bx bx-plug"></i></div>
-            <h4 class="title"><a href="#">API Development & Integration</a></h4>
-            <p class="description">Designing secure, RESTful APIs and seamlessly integrating complex third-party services and webhooks.</p>
+            <div class="icon"><i class="bx bx-code-alt"></i></div>
+            <h4 class="title"><a href="#skills">Python Development</a></h4>
+            <p class="description">
+              Building backend applications, APIs, integrations, and automation solutions using Python, Django, and Flask.
+            </p>
           </div>
+
           <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="200">
             <div class="icon"><i class="bx bx-cloud"></i></div>
-            <h4 class="title"><a href="#">Cloud Infrastructure (AWS)</a></h4>
-            <p class="description">Leveraging AWS SQS for event-driven messaging, S3 for storage, and Redis for distributed high-speed caching.</p>
+            <h4 class="title"><a href="#skills">Cloud Integrations</a></h4>
+            <p class="description">
+              Working with AWS S3, AWS SQS, Azure Functions, Azure SQL Database, and Azure Data Lake Storage.
+            </p>
           </div>
+
           <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="300">
-            <div class="icon"><i class="bx bx-trending-up"></i></div>
-            <h4 class="title"><a href="#">Algorithmic Trading</a></h4>
-            <p class="description">Building automated execution bots handling real-time WebSockets and complex financial broker APIs.</p>
+            <div class="icon"><i class="bx bx-group"></i></div>
+            <h4 class="title"><a href="#resume">Technical Leadership</a></h4>
+            <p class="description">
+              Leading development teams, making technical decisions, conducting code reviews, and mentoring developers.
+            </p>
           </div>
+
           <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="400">
-            <div class="icon"><i class="bx bx-server"></i></div>
-            <h4 class="title"><a href="#">Backend Optimization</a></h4>
-            <p class="description">Tuning database queries, managing background cron jobs, and optimizing system throughput for high-traffic environments.</p>
+            <div class="icon"><i class="bx bx-trending-up"></i></div>
+            <h4 class="title"><a href="#projects">Algorithmic Trading Systems</a></h4>
+            <p class="description">
+              Developing multi-broker trading applications with real-time WebSocket feeds, concurrent processing, and automated execution.
+            </p>
           </div>
+
           <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="500">
             <div class="icon"><i class="bx bx-data"></i></div>
-            <h4 class="title"><a href="#">Database Management</a></h4>
-            <p class="description">Architecting robust data models using PostgreSQL, handling migrations, and integrating NoSQL solutions like MongoDB.</p>
+            <h4 class="title"><a href="#skills">Performance & Data Engineering</a></h4>
+            <p class="description">
+              Optimizing database operations, implementing Redis caching, asynchronous processing, and data integration workflows.
+            </p>
           </div>
-        </div>
 
+        </div>
       </div>
     </section>
 
+
+    <!-- Contact Section -->
     <section id="contact" class="contact">
       <div class="container">
 
         <div class="section-title">
           <h2>Contact</h2>
+          <p>Feel free to get in touch for professional opportunities and technical collaborations.</p>
         </div>
 
         <div class="row" data-aos="fade-in">
 
+          <!-- Left Side: Contact Information -->
           <div class="col-lg-5 d-flex align-items-stretch">
-            <div class="info">
+            <div class="info w-100">
+
               <div class="address">
                 <i class="icofont-google-map"></i>
                 <h4>Location:</h4>
-                <p>India (Available for Global Remote)</p>
+                <p>Pune, Maharashtra, India</p>
               </div>
 
               <div class="email">
                 <a href="mailto:pratikmahobiya20@gmail.com">
-                <i class="icofont-envelope"></i>
-                <h4>Email:</h4>
-                <p>pratikmahobiya20@gmail.com</p>
+                  <i class="icofont-envelope"></i>
+                  <h4>Email:</h4>
+                  <p>pratikmahobiya20@gmail.com</p>
                 </a>
               </div>
 
               <div class="phone">
                 <a href="tel:+917000681073">
-                <i class="icofont-phone"></i>
-                <h4>Call:</h4>
-                <p>+91 7000 68 10 73</p>
+                  <i class="icofont-phone"></i>
+                  <h4>Call:</h4>
+                  <p>+91 7000 68 10 73</p>
                 </a>
               </div>
 
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d236192.28840761687!2d82.60675693263863!3d22.33457159708994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a278f26de2eba65%3A0x3048cc6dcbdadff4!2sKorba%2C%20Chhattisgarh!5e0!3m2!1sen!2sin!4v1612589651663!5m2!1sen!2sin" frameborder="0" style="border:0; width: 100%; height: 290px;" allowfullscreen></iframe>
-
             </div>
-
           </div>
 
+          <!-- Right Side: Contact Form -->
           <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
-            <form action="/contact/" method="post" role="form" class="php-email-form" enctype="multipart/form-data">
+
+            <form action="/contact/"
+                  method="post"
+                  role="form"
+                  class="php-email-form w-100"
+                  enctype="multipart/form-data">
+
               {% csrf_token %}
+
               <div class="form-row">
+
                 <div class="form-group col-md-6">
                   <label for="id_Name">Your Name</label>
-                  <input type="text" class="form-control" id="id_Name" name="Name" data-rule="minlen:4" data-msg="Please enter your Name.">
+                  <input type="text"
+                        class="form-control"
+                        id="id_Name"
+                        name="Name"
+                        data-rule="minlen:4"
+                        data-msg="Please enter your Name.">
                   <div class="validate"></div>
                 </div>
+
                 <div class="form-group col-md-6">
                   <label for="id_Email">Your Email</label>
-                  <input type="email" class="form-control" id="id_Email" name="Email" data-rule="email" data-msg="Please enter a valid email." />
+                  <input type="email"
+                        class="form-control"
+                        id="id_Email"
+                        name="Email"
+                        data-rule="email"
+                        data-msg="Please enter a valid email.">
                   <div class="validate"></div>
                 </div>
+
               </div>
+
               <div class="form-group">
                 <label for="id_Contact">Contact</label>
-                <input type="tel" class="form-control" id="id_Contact" name="Contact" data-rule="minlen:10" data-msg="Please enter at least 10 Digit Number" />
+                <input type="tel"
+                      class="form-control"
+                      id="id_Contact"
+                      name="Contact"
+                      data-rule="minlen:10"
+                      data-msg="Please enter at least 10 Digit Number">
                 <div class="validate"></div>
               </div>
+
               <div class="form-group">
                 <label for="id_Message">Message</label>
-                <textarea class="form-control" id="id_Message" name="Message" rows="10" data-rule="required" data-msg="Please write something for us"></textarea>
+                <textarea class="form-control"
+                          id="id_Message"
+                          name="Message"
+                          rows="10"
+                          data-rule="required"
+                          data-msg="Please write something for us"></textarea>
                 <div class="validate"></div>
               </div>
-              <div class="text-center"><button type="submit">Send Message</button></div>
+
+              <div class="text-center">
+                <button type="submit">Send Message</button>
+              </div>
+
             </form>
+
           </div>
+
         </div>
       </div>
+
       <script src="{% static 'vendor/jquery/jquery.min.js' %}"></script>
       <script src="{% static 'js/materialize.min.js' %}"></script>
 
       {% if messages %}
-          {% for message in messages %}
-            <script>
-              Materialize.toast('{{ message }}', 2000);
-            </script>
-          {% endfor %}
+        {% for message in messages %}
+          <script>
+            Materialize.toast('{{ message|escapejs }}', 2000);
+          </script>
+        {% endfor %}
       {% endif %}
+
     </section>
+
+
   </main>
 
   <footer id="footer">
     <div class="container">
-      <div class="copyright">Copyright © <strong><script>document.write(new Date().getFullYear());</script></strong>
+      <div class="copyright">
+        Copyright © <strong><script>document.write(new Date().getFullYear());</script></strong>
       </div>
+
       <div class="credits">
-        <p>Developed/Managed/Powered By <strong><a href="https://github.com/PratikMahobiya?tab=repositories" target="_blank">@Pratik_Mahobiya</a></strong></p>
+        <p>
+          Developed/Managed/Powered By
+          <strong>
+            <a href="https://github.com/PratikMahobiya?tab=repositories" target="_blank" rel="noopener noreferrer">@Pratik_Mahobiya</a>
+          </strong>
+        </p>
       </div>
     </div>
   </footer>
 
-  <a href="#" class="back-to-top"><i class="icofont-simple-up"></i></a>
+  <a href="#" class="back-to-top">
+    <i class="icofont-simple-up"></i>
+  </a>
 
   <script src="{% static 'vendor/jquery/jquery.min.js' %}"></script>
   <script src="{% static 'vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
@@ -441,7 +582,6 @@
   <script src="{% static 'vendor/owl.carousel/owl.carousel.min.js' %}"></script>
   <script src="{% static 'vendor/typed.js/typed.min.js' %}"></script>
   <script src="{% static 'vendor/aos/aos.js' %}"></script>
-
   <script src="{% static 'js/main.js' %}"></script>
 
 </body>
