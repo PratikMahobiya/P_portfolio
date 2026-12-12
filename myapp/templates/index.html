@@ -22,7 +22,6 @@
   <link href="{% static 'vendor/owl.carousel/assets/owl.carousel.min.css' %}" rel="stylesheet">
   <link href="{% static 'vendor/aos/aos.css' %}" rel="stylesheet">
 
-  <link href="{% static 'css/materialize.min.css' %}" rel="stylesheet">
   <link href="{% static 'css/style.css' %}" rel="stylesheet">
 </head>
 
@@ -89,7 +88,7 @@
 
         <div class="row">
           <div class="col-lg-4" data-aos="fade-right">
-            <img src="{% static 'img/profile-5.jpg' %}" class="img-fluid" alt="Pratik Mahobiya">
+            <img src="{% static 'img/profile-5.jpg' %}" class="img-fluid" alt="Pratik Mahobiya" loading="lazy">
           </div>
 
           <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
@@ -471,10 +470,13 @@
             <form action="/contact/"
                   method="post"
                   role="form"
-                  class="php-email-form w-100"
-                  enctype="multipart/form-data">
+                  class="php-email-form w-100">
 
               {% csrf_token %}
+              <div style="position:absolute;left:-9999px;" aria-hidden="true">
+                <label for="id_website">Website</label>
+                <input type="text" id="id_website" name="website" tabindex="-1" autocomplete="off">
+              </div>
 
               <div class="form-row">
 
@@ -535,15 +537,23 @@
         </div>
       </div>
 
-      <script src="{% static 'vendor/jquery/jquery.min.js' %}"></script>
-      <script src="{% static 'js/materialize.min.js' %}"></script>
-
       {% if messages %}
-        {% for message in messages %}
-          <script>
-            Materialize.toast('{{ message|escapejs }}', 2000);
-          </script>
-        {% endfor %}
+        <div id="toast-container" style="position:fixed;top:20px;right:20px;z-index:9999;max-width:360px;">
+          {% for message in messages %}
+            <div class="alert alert-{{ message.tags|default:'info' }} alert-dismissible fade show shadow-sm mb-2" role="alert">
+              {{ message }}
+              <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+              </button>
+            </div>
+          {% endfor %}
+        </div>
+        <script>
+          setTimeout(function () {
+            var container = document.getElementById('toast-container');
+            if (container) { container.style.display = 'none'; }
+          }, 4000);
+        </script>
       {% endif %}
 
     </section>
@@ -554,7 +564,7 @@
   <footer id="footer">
     <div class="container">
       <div class="copyright">
-        Copyright © <strong><script>document.write(new Date().getFullYear());</script></strong>
+        Copyright © <strong>{% now "Y" %}</strong>
       </div>
 
       <div class="credits">

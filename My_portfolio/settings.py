@@ -25,7 +25,14 @@ SECRET_KEY = '2hy=$v0ub&omm_%d)a$q(g$5f*z04xd3+lbvg_39#xa_18o@0='
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['192.168.29.145','192.168.0.19','127.0.0.1','pratikmahobiya.pythonanywhere.com', 'localhost','https://glorious-couscous-5xpx5r69g5wh94v-8000.app.github.dev/']
+ALLOWED_HOSTS = [
+    '192.168.29.145',
+    '192.168.0.19',
+    '127.0.0.1',
+    'pratikmahobiya.pythonanywhere.com',
+    'localhost',
+    'glorious-couscous-5xpx5r69g5wh94v-8000.app.github.dev',
+]
 
 
 # Application definition
@@ -122,4 +129,19 @@ USE_TZ = True
 STATIC_URL = '/static/'
 STATIC_ROOT = os.path.join(BASE_DIR, 'static')
 MEDIA_URL = '/media/'
-MEDIA_ROOT = os.path.join(BASE_DIR, 'myapp')
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+if not DEBUG:
+    SECURE_BROWSER_XSS_FILTER = True
+    SECURE_CONTENT_TYPE_NOSNIFF = True
+    SESSION_COOKIE_SECURE = True
+    CSRF_COOKIE_SECURE = True
+    X_FRAME_OPTIONS = 'DENY'
+
+
+SMTP_SENDER_NAME='New Inquiry'
+SMTP_SENDER_EMAIL='moneyballalgos@gmail.com'
+SMTP_SENDER_LOGIN='7da65c001@smtp-brevo.com'
+SMTP_SENDER_PASSWORD='t6KCV3yS9sX0jWBM'
